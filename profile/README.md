@@ -36,7 +36,7 @@ public contract, released with each Infinovae version, MIT licensed.
 |---|---|---|
 | JavaScript / TypeScript | [infinovae-js](https://github.com/infinovae/infinovae-js) | `@infinovae/sdk` (npm) |
 | PHP | [infinovae-php](https://github.com/infinovae/infinovae-php) | `infinovae/infinovae-php` (Packagist) |
-| Python | coming soon | `infinovae` (PyPI) |
+| Python | [infinovae-python](https://github.com/infinovae/infinovae-python) | `infinovae` (PyPI) |
 
 Each one handles authentication, retries and rate limits, idempotent
 creations, typed errors, pagination, files, amounts without floating point,
